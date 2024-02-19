@@ -11,3 +11,4 @@ WOWOWOWO
 ![](https://avatars.githubusercontent.com/u/6541847?v=4)
 
 [Guia de hechizos(leer en caso de duda)](http://dnd5e.wikidot.com/spells)
+https://media.tenor.com/MNJZSMBEd2oAAAAe/nah-id-win.png
