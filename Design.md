@@ -122,3 +122,13 @@ If the player takes too long to finish a level, the message "Hurry up!" will app
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b1/Baron_von_blubba_arcade.png/revision/latest?cb=20121224020734) | Skel-Monsta| These enemies usually appear after the player takes too long to complete a level after the message "Hurry up!" alert text appears. They are invincible, and they won't stop going after the player until they lose a life or defeat all the enemies.| 
 
+### Bubbles and special bubbles
+Throughout the game, the player is able to shoot bubbles to attack the enemies, but sometimes, special bubbles have unique abilities that make the level easier, damaging the enemies faster, or completely flooding the platforms sweeping them away. In the game, there are 4 special bubbles:
+
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/f/f4/Lightning_Bubble_BB.png/revision/latest?cb=20130107231522)| Thunder Bubble| Thunder Bubbles release a small bolt of lightning that travels across the screen dealing damage to the enemies.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a0/Fire_Bubble_BB.png/revision/latest?cb=20130107230903)| Fire Bubble| Fire Bubbles release a flame that falls downwards, spreading into a carpet of fire across the ground after it makes contact. Any enemies that walk across the flames will instantly be defeated. The fire will not damage the player, but they will not be able to move for several seconds after making contact with the flames.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/8/89/Fireball_Bubble_BB.png/revision/latest?cb=20130107230952)| Special Bubble| Special Bubbles replace the player's bubble shooting ability with a set number of fireballs that defeat enemies on contact. These special bubbles are really rare, with them only having a 0.02% (1 in 4096 special bubbles) chance of appearing.|
+
