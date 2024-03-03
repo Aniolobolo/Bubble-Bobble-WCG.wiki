@@ -153,6 +153,5 @@ The original arcade machine containing Bubble Bobble has 4 control inputs for ea
 * Joystick: The joystick's purpose is to control the horizontal movement of the players.
 * Bubble button: The bubble button allows the players to shoot bubbles to attack the enemies.
 * Jump button: The jump button allows the players to jump vertically.
-* Bub/Bob button (Player selection/Start): This button allows the player to select the character that they want to play as and start the game.
+* Start: This button allows the player to start the game.
 
-![](file:///C:/Users/asier/OneDrive/Pictures/Screenshots/Captura%20de%20pantalla%202024-03-03%20182904.png)
