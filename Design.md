@@ -31,7 +31,7 @@ And these bonus items:
 
 This level is the sixty-fourth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game. This level does not include a bonus item.
 
-Difficulty: Easy
+Difficulty: Medium
 
 In this level, we can find these enemies:
 | Sprite| Name| Description|
@@ -62,7 +62,7 @@ In this level, we can find these enemies:
 
 This level is the eighty-third one in the original game, we used it to introduce the player to different enemies that appear in the game. This level does not include any special bubbles or bonus items.
 
-Difficulty: Medium
+Difficulty: Hard
 
 In this level, we can find these enemies:
 | Sprite| Name| Description|
