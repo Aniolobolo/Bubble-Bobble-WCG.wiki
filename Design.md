@@ -61,3 +61,14 @@ In this level, we can find these enemies:
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/0/01/Super_socket_arcade.png/revision/latest?cb=20170918205356) | Invader| These enemies move back and forth firing a laser downwards. This laser can travel through walls.| 
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/2/2d/Willy_whistle_arcade.png/revision/latest?cb=20121224031434) | Drunk| These enemies attack by throwing bottles at the player, and move faster and jump higher than most enemies.|
+
+### Final boss:
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round83_large.gif)
+
+This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends.
+
+In this level, we can find this boss:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall and stopping intermittently to hurl out waves of whiskey bottles that damage the player if they make contact.| 
