@@ -1,17 +1,17 @@
-## Page Content
-1.[Genre](## Genre)
-2.[Similar games](## Similar games)
-3.[Technical Profile](## Technical Profile)
-4.[History of the game](## History of the game)
-5.[External links]()
+# Page Content
+1.[Genre](# Genre)
+2.
+3.
+4.
+5.
 
-## Genre
+# Genre
 Bubble bobble is a an action-platformer videogame. Action-platformer is a genre of video game that combines elements of both action and platforming gameplay. In these games, players typically control a character who must navigate through various levels filled with obstacles, enemies, and environmental hazards, often using jumping and precise movement mechanics to progress.
 
 The origin of the action-platformer genre in video games can be traced back to the early days of arcade and home console gaming in the 1980s. One of the earliest influential titles often cited as a precursor to the action-platformer genre is "Donkey Kong," released by Nintendo in 1981.
 ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nintendo.es%2FJuegos%2FProgramas-descargables-Nintendo-Switch%2FArcade-Archives-BUBBLE-BOBBLE-2321304.html&psig=AOvVaw2S5Je3NPGy5Eq1H6TrQelX&ust=1709552136783000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIDbz4-A2IQDFQAAAAAdAAAAABAT)
 
-## Similar games
+# Similar games
 * Snow Bros. (1990): Developed by Toaplan, this arcade game features gameplay mechanics similar to Bubble Bobble, where players control characters who must defeat enemies by trapping them in snowballs and then kicking them off the screen.
 ![](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/snowbros1.png)
 * Rod Land (1990): Developed by Jaleco, this arcade game features similar bubble-trapping gameplay mechanics. Players control characters armed with magic rods to trap enemies and clear stages.
@@ -20,7 +20,7 @@ The origin of the action-platformer genre in video games can be traced back to t
 * New Zealand Story (1988): Also developed by Taito, this platformer features similar cute characters and colorful levels. Players control a kiwi bird armed with arrows, navigating through levels and rescuing other kiwis.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiFj6im7SkfrE9VzEiRFmrcXf-gFnDBIygoZOHFZ9ZXPk080uGDySe2JAR3Ley_5ZxICs&usqp=CAU)
 
-## Technical Profile
+# Technical Profile
 Central Processing Unit (CPU): The game likely ran on custom arcade hardware, possibly utilizing a Z80 or similar microprocessor.
 
 ![](https://segaretro.org/images/f/f9/Z80.jpg)
@@ -36,7 +36,7 @@ Printed circuit boards (PCB) or arcade system boards, the actual hardware upon w
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bubble_Bobble_arcade_machine.jpg/220px-Bubble_Bobble_arcade_machine.jpg)
 
-## History of the game
+# History of the game
 Bubble Bobble is a platform game series originally developed and published by Taito. The first entry in the series, Bubble Bobble, was released in 1986 as an arcade cabinet.
 ![](https://www.teleadhesivo.com/es/img/arc067-jpg/folder/products-listado-merchanthover/pegatinas-coches-motos-taito-corporation-logo.jpg)
 
