@@ -16,7 +16,7 @@ This level is the first one in the original game, we used it to introduce the pl
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan| One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
 
 And these bonus items:
 | Sprite| Name| Points|
@@ -32,7 +32,7 @@ This level is the fifth one in the original game, we used it to introduce the pl
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan| One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
 
 And these special bubbles:
 | Sprite| Name| Description|
