@@ -66,7 +66,7 @@ In this level, we can find these enemies:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
-This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends. This level includes a new super bubble, the Thunder Bubble.
+This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends. This level includes a new super bubble, the Thunder Bubble. The player is granted a Drug of Thunder, now being able to shoot Thunder Bubbles whenever the player shoots a bubble, making the battle with Super Drunk a little bit easier.
 
 In this level, we can find this boss:
 | Sprite| Name| Description|
