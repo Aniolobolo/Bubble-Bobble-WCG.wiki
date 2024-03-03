@@ -13,6 +13,8 @@ The original game has 100 levels, but in our interpretation we will only include
 
 This level is the first one in the original game, we used it to introduce the player to the main mechanics easily. This level does not include any special bubbles.
 
+Difficulty: Easy
+
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
@@ -28,6 +30,8 @@ And these bonus items:
 ![](https://adamdawes.com/retrogaming/bbguide/images/round64_large.gif)
 
 This level is the sixty-fourth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game. This level does not include a bonus item.
+
+Difficulty: Easy
 
 In this level, we can find these enemies:
 | Sprite| Name| Description|
@@ -45,6 +49,8 @@ And these special bubbles:
 
 This level is the seventh one in the original game, we used it to introduce the player to different enemies that appear in the game. This level does not include any special bubbles or bonus items.
 
+Difficulty: Medium
+
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
@@ -56,6 +62,8 @@ In this level, we can find these enemies:
 
 This level is the eighty-third one in the original game, we used it to introduce the player to different enemies that appear in the game. This level does not include any special bubbles or bonus items.
 
+Difficulty: Medium
+
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
@@ -66,7 +74,9 @@ In this level, we can find these enemies:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
-This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends. This level includes a new super bubble, the Thunder Bubble. In this level, the player is granted a Drug of Thunder. If the player collects a Drug, they are given the ability to fire special bubbles instead of regular ones, which can be used to damage the boss.
+This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends. This level includes a new super bubble, the Thunder Bubble. In this level, the player is granted a Drug of Thunder. If the player collects this Drug, they are given the ability to fire the Thunder Bubble instead of regular ones, which can be used to damage the boss.
+
+Difficulty: Hard
 
 In this level, we can find this boss:
 | Sprite| Name| Description|
