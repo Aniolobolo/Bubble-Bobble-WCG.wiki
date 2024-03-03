@@ -116,6 +116,8 @@ The player's only way to defeat the enemies is to shoot bubbles at them. After s
 
 After the player bursts through the bubble containing an enemy, the bubble will leave behind an item that is worth a certain score to the player, in some levels, defeating all the enemies makes a rare item appear, that usually grants the player a high amount of score.
 
+If there is only one last enemy standing, this enemy will get angry, making it turn red and move faster.
+
 If the player takes too long to finish a level, the message "Hurry up!" will appear on the screen, making the player know that they should finish the level soon, defeating all the enemies on screen. After the message has appeared on the screen, the enemies get angry, making them turn red and move faster. If the level is not beaten soon after the enemies got angry, an invincible enemy will appear, going after the player until they lose a life or defeat all the enemies. This enemy is the Skel-Monsta.
 
 | Sprite| Name| Description|
@@ -131,4 +133,10 @@ Throughout the game, the player is able to shoot bubbles to attack the enemies, 
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a0/Fire_Bubble_BB.png/revision/latest?cb=20130107230903)| Fire Bubble| Fire Bubbles release a flame that falls downwards, spreading into a carpet of fire across the ground after it makes contact. Any enemies that walk across the flames will instantly be defeated. The fire will not damage the player, but they will not be able to move for several seconds after making contact with the flames.|
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/8/89/Fireball_Bubble_BB.png/revision/latest?cb=20130107230952)| Special Bubble| Special Bubbles replace the player's bubble shooting ability with a set number of fireballs that defeat enemies on contact. These special bubbles are really rare, with them only having a 0.02% (1 in 4096 special bubbles) chance of appearing.|
+
+### Progression
+Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
+
+### Hit points, Score, and Lives
+In Bubble Bobble, the player 
 
