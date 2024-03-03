@@ -22,3 +22,19 @@ And these bonus items:
 | Sprite| Name| Points|
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/e/e8/Cherry_BB.png/revision/latest?cb=20180422205617)| Cherry | 700 |
+
+### Level 2:
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round05_large.gif)
+
+This level is the fifth one in the original game, we used it to introduce the player to one of the power-ups that appear throughout the game.
+
+In this level, we can find these enemies:
+| Sprite| Name| Points| Description|
+| --- | --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+
+And these bonus items:
+| Sprite| Name| Points|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/6/6b/Strawberry_Shaved_Ice_BB.png/revision/latest?cb=20180422210342)| Strawberry Shaved Ice| 750 |
