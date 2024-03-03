@@ -1,12 +1,16 @@
 ##  Page Content
 * [Narrative Structure](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#narrative-structure)
 * [Level Analysis](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-analysis)
-  * Level 1
-  * Level 2
-  * Level 3
-  * Level 4
-  * Final Boss
-* Gameplay
+  * [Level 1](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-1)
+  * [Level 2](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-2)
+  * [Level 3](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-3)
+  * [Level 4](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-4)
+  * [Final boss](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#final-boss)
+* [Gameplay](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#gameplay)
+  * [Mechanics](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#mechanics)
+  * [Progression](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#progression)
+  * [Score & Lives](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#score--lives)
+* [Controls](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#controls)
 
 # Narrative Structure
 The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that live peacefully with their girlfriends, Betty and Patty. One day, Betty and Patty get lost in the Magician's Forest, stumbling into the Cave of Monsters, where they find an evil wizard called Super Drunk, that kidnaps them. In an attempt to rescue their girlfriends, Bubby and Bobby try to enter the Cave of Monsters, but they are transformed into two Bubble Dragons by Super Drunk. Now transformed as bubble shooting dragons, they are known as Bub and Bob, and their mission is to progress through 100 floors of the Cave of Monsters, meeting their new abilities, and defeating the enemies they will meet to finally rescue their girlfriends.
@@ -136,10 +140,10 @@ Throughout the game, the player is able to shoot bubbles to attack the enemies, 
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a0/Fire_Bubble_BB.png/revision/latest?cb=20130107230903)| Fire Bubble| Fire Bubbles release a flame that falls downwards, spreading into a carpet of fire across the ground after it makes contact. Any enemies that walk across the flames will instantly be defeated. The fire will not damage the player, but they will not be able to move for several seconds after making contact with the flames.|
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/8/89/Fireball_Bubble_BB.png/revision/latest?cb=20130107230952)| Special Bubble| Special Bubbles replace the player's bubble shooting ability with a set number of fireballs that defeat enemies on contact. These special bubbles are really rare, with them only having a 0.02% (1 in 4096 special bubbles) chance of appearing.|
 
-### Progression
+## Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
 
-### Score & Lives
+## Score & Lives
 When the player defeats an enemy, the exploded bubble will leave behind an item that is worth a certain amount of score, this item will move to a random point on the level, forcing the player to get to this item's position if they want to increase their highscore. 
 
 In some levels, bonus items will appear after defeating all the enemies. Bonus items usually are worth a higher amount of score than normal items, but eliminating players can also make rare items appear, that are worth a lot of score, so it's very important to go after the items left behind by the bubbles after eliminating enemies.
