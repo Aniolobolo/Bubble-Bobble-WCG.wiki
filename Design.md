@@ -25,24 +25,19 @@ And these bonus items:
 
 ### Level 2:
 
-![](https://adamdawes.com/retrogaming/bbguide/images/round05_large.gif)
+![](https://adamdawes.com/retrogaming/bbguide/images/round64_large.gif)
 
-This level is the fifth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game.
+This level is the sixty-fourth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game. This level does not include a bonus item.
 
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan| One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/0/01/Super_socket_arcade.png/revision/latest?cb=20170918205356) | Invader| These enemies move back and forth firing a laser downwards. This laser can travel through walls.|
 
 And these special bubbles:
 | Sprite| Name| Description|
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
-
-And these bonus items:
-| Sprite| Name| Points|
-| --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/6/6b/Strawberry_Shaved_Ice_BB.png/revision/latest?cb=20180422210342)| Strawberry Shaved Ice| 750 |
 
 ### Level 3:
 
