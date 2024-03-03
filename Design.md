@@ -116,6 +116,8 @@ The player's only way to defeat the enemies is to shoot bubbles at them. After s
 
 After the player bursts through the bubble containing an enemy, the bubble will leave behind an item that is worth a certain score to the player, in some levels, defeating all the enemies makes a rare item appear, that usually grants the player a high amount of score.
 
+Extend Bubbles will spawn if the player defeats two or more enemies at once by trapping them in bubbles and popping them simultaneously. Extend Bubbles are bubbles containing letters that spell the word "EXTEND", after all 6 Extend Bubbles are popped, the player will receive an extra life after a short cutscene.
+
 If there is only one last enemy standing, this enemy will get angry, making it turn red and move faster.
 
 If the player takes too long to finish a level, the message "Hurry up!" will appear on the screen, making the player know that they should finish the level soon, defeating all the enemies on screen. After the message has appeared on the screen, the enemies get angry, making them turn red and move faster. If the level is not beaten soon after the enemies got angry, an invincible enemy will appear, going after the player until they lose a life or defeat all the enemies. This enemy is the Skel-Monsta.
@@ -137,6 +139,17 @@ Throughout the game, the player is able to shoot bubbles to attack the enemies, 
 ### Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
 
-### Hit points, Score, and Lives
-In Bubble Bobble, the player 
+### Score & Lives
+When the player defeats an enemy, the exploded bubble will leave behind an item that is worth a certain amount of score, this item will move to a random point on the level, forcing the player to get to this item's position if they want to increase their highscore. 
+
+In some levels, bonus items will appear after defeating all the enemies. Bonus items usually are worth a higher amount of score than normal items, but eliminating players can also make rare items appear, that are worth a lot of score, so it's very important to go after the items left behind by the bubbles after eliminating enemies.
+
+In Bubble Bobble, the player starts with 3 lives, these lives can be lost if the player is attacked by an enemy. After losing a life, the player will respawn in the start position of the level, having a couple of seconds of invincibility, letting the player move to a safer place or defeating all the enemies at once if possible.
+
+The player is also able to gain extra lives after completing a level after collecting all 6 EXTEND Bubbles.
+
+## Controls
+
+
+
 
