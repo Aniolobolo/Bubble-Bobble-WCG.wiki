@@ -11,7 +11,7 @@ The original game has 100 levels, but in our interpretation we will only include
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
-This level is the first one in the original game, we used it to introduce the player to the main mechanics easily. This level does not include any power-ups.
+This level is the first one in the original game, we used it to introduce the player to the main mechanics easily. This level does not include any special bubbles.
 
 In this level, we can find these enemies:
 | Sprite| Name| Points| Description|
@@ -27,12 +27,17 @@ And these bonus items:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round05_large.gif)
 
-This level is the fifth one in the original game, we used it to introduce the player to one of the power-ups that appear throughout the game.
+This level is the fifth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game.
 
 In this level, we can find these enemies:
 | Sprite| Name| Points| Description|
 | --- | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+
+And these special bubbles:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| When popped, Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
 
 And these bonus items:
 | Sprite| Name| Points|
