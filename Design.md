@@ -37,7 +37,7 @@ In this level, we can find these enemies:
 And these special bubbles:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| When popped, Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
 
 And these bonus items:
 | Sprite| Name| Points|
