@@ -6,4 +6,5 @@ The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that l
 
 ## Level Analysis
 Level 1:
+
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
