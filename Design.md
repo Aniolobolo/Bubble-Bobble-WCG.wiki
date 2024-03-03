@@ -2,4 +2,4 @@
 
 ## Narrative Structure
 The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that live peacefully with their girlfriends, Betty and Patty. One day, Betty and Patty get lost in the Magician's Forest, stumbling into the Cave of Monsters, where they find an evil wizard called Super Drunk, that kidnaps them. In an attempt to rescue their girlfriends, Bubby and Bobby try to enter the Cave of Monsters, but they are transformed into two Bubble Dragons by Super Drunk. Now transformed as bubble shooting dragons, they are known as Bub and Bob, and their mission is to progress through 100 floors of the Cave of Monsters, meeting their new abilities, and defeating the enemies they will meet to finally rescue their girlfriends.
-![](https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/c_scale,w_400/ncom/es_LA/games/switch/a/arcade-archives-bubble-bobble-switch/screenshot-gallery/screenshot06)
+![](https://images.launchbox-app.com/aebf3d8e-aee9-43fc-8356-f7caca73f6dc.png)
