@@ -12,6 +12,7 @@ The original game has 100 levels, but in our interpretation we will only include
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
 
 This level is the first one in the original game, we used it to introduce the player to the main mechanics easily. This level does not include any power-ups.
+
 In this level, we can find these enemies:
 | Sprite| Name| Points| Description|
 | --- | --- | --- | --- |
