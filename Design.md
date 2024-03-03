@@ -64,11 +64,11 @@ In this level, we can find these enemies:
 
 ### Final boss:
 
-![](https://adamdawes.com/retrogaming/bbguide/images/round83_large.gif)
+![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
 This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends.
 
 In this level, we can find this boss:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall and stopping intermittently to hurl out waves of whiskey bottles that damage the player if they make contact.| 
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b5/Grumple_grommit_arcade.png/revision/latest?cb=20121224021624) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall and stopping intermittently to hurl out waves of whiskey bottles that damage the player if they make contact.| 
