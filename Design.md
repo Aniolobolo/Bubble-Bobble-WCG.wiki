@@ -17,4 +17,7 @@ In this level, we can find these enemies:
 | --- | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
 
-Eliminating the enemies will turn them into fruit that grant score to the player. After clearing all the enemies from the level, a bonus fruit will appear. In this level, this bonus fruit is a 
+And these items:
+| Sprite| Name| Points|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/e8/Cherry_BB.png/revision/latest?cb=20180422205617)| Cherry | 700 |
