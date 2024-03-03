@@ -98,3 +98,19 @@ And these special bubbles:
 | Sprite| Name| Description|
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/f/f4/Lightning_Bubble_BB.png/revision/latest?cb=20130107231522)| Thunder Bubble| Thunder Bubbles release a small bolt of lightning that travels across the screen dealing damage to the enemies.|
+
+## Gameplay
+The main goal of the original game is to progress through all the 100 levels without dying and finally defeat Super Drunk, the main villain, to rescue the girlfriends of the protagonists. 
+
+In this game, the player is able to move and jump on platforms and shoot bubbles at the enemies to defeat them. The player is able to jump on the bubbles it shoots to get access to higher platforms that were unreachable with a normal jump. 
+
+The player's only way to defeat the enemies is to shoot bubbles at them. After shooting an enemy with a bubble, the enemy gets trapped in it, and the player has to burst through the bubble to finally defeat the enemy, or else it will release from the bubble after some time. 
+
+After the player bursts through the bubble containing an enemy, the bubble will leave behind an item that is worth a certain score to the player, in some levels, defeating all the enemies makes a rare item appear, that usually grants the player a high amount of score.
+
+If the player takes too long to finish a level, the message "Hurry up!" will appear on the screen, making the player know that they should finish the level soon, defeating all the enemies on screen. After the message has appeared on the screen, the enemies get angry, making them turn red and move faster. If the level is not beaten soon after the enemies got angry, an invincible enemy will appear, going after the player until they lose a life or defeat all the enemies. This enemy is the Skel-Monsta.
+
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b1/Baron_von_blubba_arcade.png/revision/latest?cb=20121224020734) | Skel-Monsta| These enemies usually appear after the player takes too long to complete a level after the message "Hurry up!" alert text appears. They are invincible, and they won't stop going after the player until they lose a life or defeat all the enemies.| 
+
