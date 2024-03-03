@@ -146,10 +146,13 @@ In some levels, bonus items will appear after defeating all the enemies. Bonus i
 
 In Bubble Bobble, the player starts with 3 lives, these lives can be lost if the player is attacked by an enemy. After losing a life, the player will respawn in the start position of the level, having a couple of seconds of invincibility, letting the player move to a safer place or defeating all the enemies at once if possible.
 
-The player is also able to gain extra lives after completing a level after collecting all 6 EXTEND Bubbles.
+The player is also able to gain extra lives after collecting all 6 EXTEND Bubbles.
 
 ## Controls
+The original arcade machine containing Bubble Bobble has 4 control inputs for each player, these are:
+* Joystick: The joystick's purpose is to control the horizontal movement of the players.
+* Bubble button: The bubble button allows the players to shoot bubbles to attack the enemies.
+* Jump button: The jump button allows the players to jump vertically.
+* Bub/Bob button (Player selection/Start): This button allows the player to select the character that they want to play as and start the game.
 
-
-
-
+![](file:///C:/Users/asier/OneDrive/Pictures/Screenshots/Captura%20de%20pantalla%202024-03-03%20182904.png)
