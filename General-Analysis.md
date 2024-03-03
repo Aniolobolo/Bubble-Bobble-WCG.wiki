@@ -15,13 +15,16 @@ The origin of the action-platformer genre in video games can be traced back to t
 * Snow Bros. (1990): Developed by Toaplan, this arcade game features gameplay mechanics similar to Bubble Bobble, where players control characters who must defeat enemies by trapping them in snowballs and then kicking them off the screen.
 ![](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/snowbros1.png)
 * Rod Land (1990): Developed by Jaleco, this arcade game features similar bubble-trapping gameplay mechanics. Players control characters armed with magic rods to trap enemies and clear stages.
+
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/9/98/ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png/220px-ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png)
 * New Zealand Story (1988): Also developed by Taito, this platformer features similar cute characters and colorful levels. Players control a kiwi bird armed with arrows, navigating through levels and rescuing other kiwis.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiFj6im7SkfrE9VzEiRFmrcXf-gFnDBIygoZOHFZ9ZXPk080uGDySe2JAR3Ley_5ZxICs&usqp=CAU)
 
 ## Technical Profile
 Central Processing Unit (CPU): The game likely ran on custom arcade hardware, possibly utilizing a Z80 or similar microprocessor.
+
 ![](https://segaretro.org/images/f/f9/Z80.jpg)
+
 * A display output, on which the game is displayed. They may display either raster or vector graphics, raster being most common. Standard resolution is between 262.5 and 315 vertical lines,depending on the refresh rate (usually between 50 and 60 Hz). Slower refresh rates allow for better vertical resolution. Monitors may be oriented horizontally or vertically, depending on the game. Some games use more than one monitor. Some newer cabinets have monitors that can display high-definition video.
 * An audio output for sound effects and music, usually produced from a sound chip.
 Printed circuit boards (PCB) or arcade system boards, the actual hardware upon which the game runs. Hidden within the cabinet. Some systems, such as the SNK Neo-Geo MVS, use a mainboard with game carts. Some mainboards may hold multiple game carts as well.
@@ -35,7 +38,7 @@ Printed circuit boards (PCB) or arcade system boards, the actual hardware upon w
 
 ## History of the game
 Bubble Bobble is a platform game series originally developed and published by Taito. The first entry in the series, Bubble Bobble, was released in 1986 as an arcade cabinet.
-https://www.teleadhesivo.com/es/img/arc067-jpg/folder/products-listado-merchanthover/pegatinas-coches-motos-taito-corporation-logo.jpg
+![](https://www.teleadhesivo.com/es/img/arc067-jpg/folder/products-listado-merchanthover/pegatinas-coches-motos-taito-corporation-logo.jpg)
 Taito Corporation[b] is a Japanese company that specializes in video games, toys, arcade cabinets, and game centers, based in Shinjuku, Tokyo. The company was founded by Michael Kogan in 1953 as the Taito Trading Company, importing vodka, vending machines, and jukeboxes into Japan. It began production of video games in 1973. In 2005, Taito was purchased by Square Enix, becoming a wholly owned subsidiary by 2006.
 
 
