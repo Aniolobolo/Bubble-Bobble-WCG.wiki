@@ -18,9 +18,9 @@ Aniol López Ortega
 - [Aniolobolo](https://github.com/Aniolobolo)
 
 ## Sections Index
-1. General analysis
-2. Design
-3. UI
-4. Audio
-5. Art
-6. External Links
+1. [General Analysis](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis)
+2. [Design](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design)
+3. [UI](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/UI)
+4. [Audio](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Audio)
+5. [Art](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Art)
+6. [External Links](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/External-links)
