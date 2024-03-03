@@ -5,8 +5,13 @@ Chesburg
 The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that live peacefully with their girlfriends, Betty and Patty. One day, Betty and Patty get lost in the Magician's Forest, stumbling into the Cave of Monsters, where they find an evil wizard called Super Drunk, that kidnaps them. In an attempt to rescue their girlfriends, Bubby and Bobby try to enter the Cave of Monsters, but they are transformed into two Bubble Dragons by Super Drunk. Now transformed as bubble shooting dragons, they are known as Bub and Bob, and their mission is to progress through 100 floors of the Cave of Monsters, meeting their new abilities, and defeating the enemies they will meet to finally rescue their girlfriends.
 
 ## Level Analysis
-The original game has 100 levels, but in our interpretation we will only include 4 levels and the final boss. Here's an analysis of the levels we will use.
+The original game has 100 levels, but in our interpretation we will only include 4 levels and the final boss. An analysis of the levels we will use can be found below.
 
 Level 1:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
+This level is the first one in the original game, we used it to introduce the player to the main mechanics easily.
+In this level, we can find these enemies:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan |  One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
