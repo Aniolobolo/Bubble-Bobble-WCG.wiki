@@ -59,4 +59,5 @@ This level is the eighty-third one in the original game, we used it to introduce
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/0/01/Super_socket_arcade.png/revision/latest?cb=20170918205356) | Invader| These enemies move back and forth firing a laser downwards. This laser can travel through walls.| | ![](https://static.wikia.nocookie.net/bubblebobble/images/2/2d/Willy_whistle_arcade.png/revision/latest?cb=20121224031434) | Drunk| These enemies attack by throwing bottles at the player, and move faster and jump higher than most enemies. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/0/01/Super_socket_arcade.png/revision/latest?cb=20170918205356) | Invader| These enemies move back and forth firing a laser downwards. This laser can travel through walls.| 
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/2/2d/Willy_whistle_arcade.png/revision/latest?cb=20121224031434) | Drunk| These enemies attack by throwing bottles at the player, and move faster and jump higher than most enemies. |
