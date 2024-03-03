@@ -1,6 +1,6 @@
 # Page Content
-* Narrative Structure
-* Level Analysis
+* [Narrative Structure](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#narrative-structure)
+* [Level Analysis](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#level-analysis)
   * Level 1
   * Level 2
   * Level 3
