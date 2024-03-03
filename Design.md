@@ -14,8 +14,8 @@ The original game has 100 levels, but in our interpretation we will only include
 This level is the first one in the original game, we used it to introduce the player to the main mechanics easily. This level does not include any special bubbles.
 
 In this level, we can find these enemies:
-| Sprite| Name| Points| Description|
-| --- | --- | --- | --- |
+| Sprite| Name| Description|
+| --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
 
 And these bonus items:
@@ -30,8 +30,8 @@ And these bonus items:
 This level is the fifth one in the original game, we used it to introduce the player to one of the special bubbles that appear throughout the game.
 
 In this level, we can find these enemies:
-| Sprite| Name| Points| Description|
-| --- | --- | --- | --- |
+| Sprite| Name| Description|
+| --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
 
 And these special bubbles:
@@ -43,3 +43,15 @@ And these bonus items:
 | Sprite| Name| Points|
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/6/6b/Strawberry_Shaved_Ice_BB.png/revision/latest?cb=20180422210342)| Strawberry Shaved Ice| 750 |
+
+### Level 3:
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round07_large.gif)
+
+This level is the seventh one in the original game, we used it to introduce the player to different enemies that appear in the game. This level does not include any special bubbles or bonus items.
+
+In this level, we can find these enemies:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Maita| One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+
