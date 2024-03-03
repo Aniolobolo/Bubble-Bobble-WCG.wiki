@@ -7,11 +7,14 @@ The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that l
 ## Level Analysis
 The original game has 100 levels, but in our interpretation we will only include 4 levels and the final boss. An analysis of the levels we will use can be found below.
 
-Level 1:
+### Level 1:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round01_large.gif)
+
 This level is the first one in the original game, we used it to introduce the player to the main mechanics easily.
 In this level, we can find these enemies:
-| Sprite| Name| Description|
+| Sprite| Name| Points| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan |  One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/3/36/Bubble_buster_arcade.png/revision/latest?cb=20121224020832) | Zen-Chan | 4000 | One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+
+Eliminating the enemies will turn them into fruit that grant score to the player. After clearing all the enemies from the level, a bonus fruit will appear. In this level, this bonus fruit is a 
