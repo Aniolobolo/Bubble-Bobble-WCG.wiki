@@ -53,5 +53,5 @@ This level is the seventh one in the original game, we used it to introduce the 
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Maita| One of the most common enemies in this game. Their main attack involves jumping and charging at the player to damage them.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Maita| These enemies walk back and forth pushing boulders when they approach the player.|
 
