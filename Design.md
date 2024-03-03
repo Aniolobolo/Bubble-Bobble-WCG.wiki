@@ -66,9 +66,14 @@ In this level, we can find these enemies:
 
 ![](https://adamdawes.com/retrogaming/bbguide/images/round00_large.gif)
 
-This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends.
+This level is the final one in the game, it includes a boss battle against Super Drunk, the main villain of the game. The player needs to defeat it to rescue Bub and Bob's girlfriends. This level includes a new super bubble, the Thunder Bubble.
 
 In this level, we can find this boss:
 | Sprite| Name| Description|
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b5/Grumple_grommit_arcade.png/revision/latest?cb=20121224021624) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall and stopping intermittently to hurl out waves of whiskey bottles that damage the player if they make contact.| 
+
+And these special bubbles:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/f/f4/Lightning_Bubble_BB.png/revision/latest?cb=20130107231522)| Thunder Bubble| Thunder Bubbles release a small bolt of lightning that travels across the screen dealing damage to the enemies.|
