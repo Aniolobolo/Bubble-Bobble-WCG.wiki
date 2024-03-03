@@ -39,6 +39,7 @@ Printed circuit boards (PCB) or arcade system boards, the actual hardware upon w
 ## History of the game
 Bubble Bobble is a platform game series originally developed and published by Taito. The first entry in the series, Bubble Bobble, was released in 1986 as an arcade cabinet.
 ![](https://www.teleadhesivo.com/es/img/arc067-jpg/folder/products-listado-merchanthover/pegatinas-coches-motos-taito-corporation-logo.jpg)
+
 Taito Corporation[b] is a Japanese company that specializes in video games, toys, arcade cabinets, and game centers, based in Shinjuku, Tokyo. The company was founded by Michael Kogan in 1953 as the Taito Trading Company, importing vodka, vending machines, and jukeboxes into Japan. It began production of video games in 1973. In 2005, Taito was purchased by Square Enix, becoming a wholly owned subsidiary by 2006.
 
 
