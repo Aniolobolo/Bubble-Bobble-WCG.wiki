@@ -111,7 +111,7 @@ In this game, the player is able to move and jump on platforms and shoot bubbles
 There are multiple enemies in the game, but their movement is fairly similar, they walk or move back and forth until they run into the player, where they start their attack sequence, like the Zen-Chan, the Maita, the Invader, or the Drunk.
 There are some bosses in the game, in our interpretation, we will include the Super Drunk boss, where it moves diagonally, bouncing on the walls until the player is close enough to start its attack.
 
-### Enemies
+### Damaging the enemies
 The player's only way to defeat the enemies is to shoot bubbles at them. After shooting an enemy with a bubble, the enemy gets trapped in it, and the player has to burst through the bubble to finally defeat the enemy, or else it will release from the bubble after some time. 
 
 After the player bursts through the bubble containing an enemy, the bubble will leave behind an item that is worth a certain score to the player, in some levels, defeating all the enemies makes a rare item appear, that usually grants the player a high amount of score.
