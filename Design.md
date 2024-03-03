@@ -50,3 +50,14 @@ In this level, we can find these enemies:
 | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Maita| These enemies walk back and forth pushing boulders when they approach the player.|
 
+### Level 4:
+
+![](https://adamdawes.com/retrogaming/bbguide/images/round83_large.gif)
+
+This level is the eighty-third one in the original game, we used it to introduce the player to different enemies that appear in the game. This level does not include any special bubbles or bonus items.
+
+In this level, we can find these enemies:
+| Sprite| Name| Description|
+| --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/0/01/Super_socket_arcade.png/revision/latest?cb=20170918205356) | Invader| These enemies move back and forth firing a laser downwards. This laser can travel through walls.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/2/2d/Willy_whistle_arcade.png/revision/latest?cb=20121224031434) | Drunk| These enemies attack by throwing bottles at the player, and move faster and jump higher than most enemies. |
