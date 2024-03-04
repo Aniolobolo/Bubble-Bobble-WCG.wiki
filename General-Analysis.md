@@ -1,7 +1,10 @@
 # Page Content
 1.[Genre](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#genre)
+
 2.[Similar games](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#similar-games)
+
 3.[Technical Profile](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#technical-profile)
+
 4.[History of the game](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#history-of-the-game)
 5.
 
