@@ -1,5 +1,5 @@
-## Page Content
+### Page Content
 * 
 
-## Game Workflow
-### Start and Main Menu
+# Game Workflow
+## Start and Main Menu
