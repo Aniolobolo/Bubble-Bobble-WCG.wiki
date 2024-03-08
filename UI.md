@@ -28,7 +28,7 @@ While the player keeps playing the game, their score and high score will update,
 
 IMAGENES DEL CONCHESUMARE DEL EXTEND
 
-### GAME OVER
+### Game Over
 
 If the player loses all of their lives, the game over screen will appear. Shortly after, the player will be able to introduce their initials in a 3 letter capacity. The scores of other players and their initials will also appear in order, depending on which player has a higher score.
 
