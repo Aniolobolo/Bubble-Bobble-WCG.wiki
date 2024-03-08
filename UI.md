@@ -37,3 +37,10 @@ IMAGEN DEL GAME OVER Y EL INITIALS
 After the player has introduced their initials, there will be a screen showing how far each player has arrived to the last level.
 
 IMAGEN DEL LEVEL REACHED
+
+### Ending and Credits
+
+After the player reaches and completes the 100th level, an ending animation will play depending on how the player has beaten the last level. If the last level is completed with two players, the true ending animation will play. After that, the end credits will roll.
+
+IMAGEN DEL ENDING Y DEL CREDITS
+
