@@ -44,3 +44,17 @@ After the player reaches and completes the 100th level, an ending animation will
 
 IMAGEN DEL ENDING Y DEL CREDITS
 
+# Heads Up Display Analysis
+
+IMAGEN
+
+* Green: Player 1's actual score. If Player 1 is not playing, there will be a text suggesting the player to insert a coin, so another player can join.
+* Red: General high score.
+* Blue: Player 2's actual score. If Player 2 is not playing, there will be a text suggesting the player to insert a coin, so another player can join.
+* Orange: Actual level that is being played.
+* Yellow: Amount of lives of Player 1. If Player 2 is also playing, there will be another display of their amount of lives on the right side of the screen.
+
+# UI Spritesheet
+
+
+
