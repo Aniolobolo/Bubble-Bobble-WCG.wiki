@@ -67,7 +67,7 @@ Difficulty: Medium
 In this level, we can find these enemies:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Maita| These enemies walk back and forth pushing boulders when they approach the player.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/9/99/Stoner_arcade.png/revision/latest?cb=20121224031228) | Mighta| These enemies walk back and forth pushing boulders when they approach the player.|
 
 ## Level 4:
 
