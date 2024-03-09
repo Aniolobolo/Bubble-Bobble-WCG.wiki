@@ -5,7 +5,7 @@
 | --- | --- | --- |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/TitleScreen.png)| Intro & Levels| [Intro/Main Theme](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/01%20Introduction%20~%20Main%20Theme.ogg) |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Scoreboard.png)| Name register |[Name register](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/08%20Name%20Register.ogg)|
-| --- | Overtime| [Overtime](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/02%20Hurry!%20~%20Main%20Theme%20(faster).ogg)|
+| ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/bublbobl.zip%20(4).png) | Hurry up!| [Hurry up!](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/02%20Hurry!%20~%20Main%20Theme%20(faster).ogg)|
 |![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Game%20Over.png) | Game over | [Game Over](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/09%20Game%20Over.ogg) |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ExtendRoom.png) | Extend room | [Extend room](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/03%20Extend%20~%20Bonus%20Music.ogg) |
 | --- | Secret room | [Secret Room](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/04%20Secret%20Room.ogg)|
