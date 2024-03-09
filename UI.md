@@ -56,5 +56,7 @@ IMAGEN
 
 # UI Spritesheet
 
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/UISpritesheet.png?raw=true)
 
+Here we can see part of the main sprite sheet from the game, adapted to the things that appear on the UI. The main aspects of this sprite sheet are the main title, the Taito logotype, the scoring system numbers, and the text typography used for the game.
 
