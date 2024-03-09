@@ -160,11 +160,13 @@ Power-ups that affect the bubbles:
 Power-ups that affect the stage, making it a bonus stage:
 | Sprite| Name| Description| Condition|
 | --- | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ea/Orange_Potion_BB.png/revision/latest?cb=20180422171902) | Orange Holy Water | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/4/43/Red_Potion_BB.png/revision/latest?cb=20180422172050) | Red Holy Water | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/bb/Green_Potion_BB.png/revision/latest?cb=20180422171548) | Green Holy Water | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a4/Yellow_Potion_BB.png/revision/latest?cb=20180422172056) | Yellow Holy Water | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ea/Orange_Potion_BB.png/revision/latest?cb=20180422171902) | Purple Holy Water | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ea/Orange_Potion_BB.png/revision/latest?cb=20180422171902) | Orange Holy Water | Turns the level into a bonus level by filling the stage with orange flowers.| Appears after falling off the bottom of the screen and coming out the top 15 times. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/4/43/Red_Potion_BB.png/revision/latest?cb=20180422172050) | Red Holy Water | Turns the level into a bonus level by filling the stage with red flowers. | Appears after falling off the bottom of the screen and coming out the top 16 times. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/bb/Green_Potion_BB.png/revision/latest?cb=20180422171548) | Green Holy Water | Turns the level into a bonus level by filling the stage with clovers. | Appears after falling off the bottom of the screen and coming out the top 17 times. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a4/Yellow_Potion_BB.png/revision/latest?cb=20180422172056) | Yellow Holy Water | Turns the level into a bonus level by filling the stage with rainbows. | Appears after falling off the bottom of the screen and coming out the top 18 times. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/2/29/Purple_Potion_BB.png/revision/latest?cb=20180422171906) | Purple Holy Water | Turns the level into a bonus level by filling the stage with music notes. | Appears after falling off the bottom of the screen and coming out the top 19 times. |
+
+
 
 ## Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
