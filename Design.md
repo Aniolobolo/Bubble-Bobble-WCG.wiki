@@ -149,13 +149,13 @@ Power-ups that affect the players:
 | --- | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/d/db/Shoes_BB.png/revision/latest?cb=20180417210958) | Shoes | Increases the player's movement speed. | Appears after the player has walked the equivalent distance of the width of the screen 15 times. |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/c/cf/Orange_Parasol_BB.png/revision/latest?cb=20180417210734) | Umbrellas | Allows the player to skip some levels. There are multiple variants: orange, red and purple, that make the player skip 3, 5 or 7 stages respectively. | Appears after popping 15 / 20 / 25 Water Bubbles respectively. |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/f/fa/Cross_of_Fire_BB.png/revision/latest?cb=20180417210445) | Cross of Fire | Gives the player the ability to shoot fireballs that eliminate enemies on contact. The effect ends after 16 fireballs have been shot. | Appears after eliminating 5 enemies with Water Bubbles. |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/d/d6/Crystal_Ring_BB.png/revision/latest?cb=20180422171542) | Rings | Gives the player some points after every step they take. There are multiple variants: crystal, ruby and amethyst, that make the player gain 10, 100 or 500 points every step respectively. | Appears after collecting 3 blue, pink or yellow candies, respectively. |
 
 Power-ups that affect the bubbles:
 | Sprite| Name| Description| Condition|
 | --- | --- | --- | --- |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/c/c1/Pink_Candy_BB.png/revision/latest?cb=20180417210734) | Candies | There are 3 types of candy that affect the bubbles. Pink candies extend the distance that the bubbles can travel, blue candies increase the speed of the bubbles, and finally yellow candies increase the firing rate of the bubbles. | Pink candies appear after shooting 35 or more bubbles. Blue candies appear after popping 35 or more bubbles. Yellow candies appear after jumping 35 or more times. |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/f/fa/Cross_of_Fire_BB.png/revision/latest?cb=20180417210445) | Cross of Fire | Gives the player the ability to shoot fireballs that eliminate enemies on contact. The effect ends after 16 fireballs have been shot. | Appears after eliminating 5 enemies with Water Bubbles. |
 
 ## Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
