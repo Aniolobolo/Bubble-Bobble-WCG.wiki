@@ -2,16 +2,9 @@
 * [Mood analysis & Concept Art](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#mood-analysis--concept-art)
 * [Art Covers](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#covers)
  * [Flyer for the North American arcade release of Bubble Bobble](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#flyer-for-the-north-american-arcade-release-of-bubble-bobble)
- * [Cover for the NES edition](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#cover-for-the-nes-edition)
- * [Cover for the master system edition](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#cover-for-the-master-system-edition)
- * [Arcade top sticker](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#arcade-top-sticker)
+ 
 * [Sprite Analysis](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#sprite-analysis)
- * [Player Spritesheets](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#player-spritesheets)
- * [Enemies Spritesheets](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#enemies-spritesheets)
- * [Items Spritesheets](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#items-spritesheets)
- * [Miscelaneous](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#misc)
- * [UI](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#ui)
- * [Tileset](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#tileset)
+ 
 * [Level Art](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-art)
  * [Level 1](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-1)
  * [Level 2](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-2)
