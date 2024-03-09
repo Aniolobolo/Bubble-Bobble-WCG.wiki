@@ -15,7 +15,34 @@ Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors 
 ## Arcade top sticker
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png" width="500" height="300">
 
---Spritesheets y algo de explicacion sobre ellos--
+# Sprite Analysis
+
+## Player spritesheets
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player1.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player2.png?raw=true)
+
+## Enemies spritesheets
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Enemies.png?raw=true)
+
+## Items spritesheet
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/fOOD.png?raw=true)
+
+## Misc. 
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Miscelaneous.png?raw=true)
+
+## UI
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ui.png?raw=true)
+
+## Tileset
+
+There is tile next to a every number. The number corresponds to the number of the level of the game.
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Tileset.png?raw=true)
+
 # Level Art
 ## Level 1
 
