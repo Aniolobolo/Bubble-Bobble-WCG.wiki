@@ -33,3 +33,7 @@ Solo si lo veo
 ## UI
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ui.png?raw=true)
+
+## Tileset
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Tileset.png?raw=true)
