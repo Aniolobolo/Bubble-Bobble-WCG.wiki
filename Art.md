@@ -2,12 +2,17 @@
 # Mood analysis & Concept Art
 Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors typical of the arcades, but the enemies and the enviorments have a unique style that gives the game his own charm.
 
+# Covers
+## Flyer for the North American arcade release of Bubble Bobble
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster1.png" width="300" height="300">
 
+## Cover for the NES edition
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster2.png" width="300" height="300">
 
+## Cover for the Master System edition
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster3.png" width="300" height="300">
 
+## Arcade top sticker
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png" width="500" height="300">
 
 --Spritesheets y algo de explicacion sobre ellos--
