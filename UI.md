@@ -10,33 +10,33 @@ On the lower part of the screen, we can also see the amount of credits the playe
 
 If the game has started and the main menu screen is on for too long and the player hasn't inserted any credits or coins, a tutorial scene will play, teaching the player how the game is played, how the mechanics work, and more. After this tutorial sequence, the game will select a random level and play a scene of how that level is completed with the two players, showing how the game looks and plays, the different enemies, etc. This level will be played with the text "GAME OVER" in the middle of the screen, as the player isn't playing the game and shouldn't be able to unless they insert a coin or a credit.
 
-IMAGEN TUTORIAL Y NIVEL BOTS
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Tutorial.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Idle%20screen(0credits).png?raw=true)
 
 ### Before the Player can Play
 
 If the player has inserted a coin or a credit, a screen will appear, telling the player to press the start button to finally play the game. In this screen, there will also be some text introducing the different amount of bonus the player will receive after reaching a certain score.
 
-IMAGEN DEL INSERT COIN
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/bublbobl.zip.png?raw=true)
 
 After the player has pressed the required button, an animation will show the two main characters and some text, introducing the main story of the game. Some time later, the player will enter the first level. At the start of every level, the screen will show the current level or round and the text "READY !". After a couple of seconds, the text will disappear, letting the player start playing the game. Even though the text has disappeared, the number corresponding to the level will always appear on the screen, making the player be able to see what level they are playing at any time.
 
-IMAGEN DEL LORE Y READY
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Start%20screen.png?raw=true)
 
 ### In-game
 
 While the player keeps playing the game, their score and high score will update, and if the enemies are killed in a certain way, some EXTEND letters may appear. Collecting all 6 EXTEND letters forming the word "EXTEND" will stop the game and play a short animation congratulating the player after obtaining all the letters. After this animation is finished, the player will receive an extra life.
 
-IMAGENES DEL CONCHESUMARE DEL EXTEND
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ExtendRoom.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ExtendRoomEnd.png?raw=true)
 
 ### Game Over
 
 If the player loses all of their lives, the game over screen will appear. Shortly after, the player will be able to introduce their initials in a 3 letter capacity. The scores of other players and their initials will also appear in order, depending on which player has a higher score.
 
-IMAGEN DEL GAME OVER Y EL INITIALS
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Game%20Over.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Scoreboard.png?raw=true)
 
 After the player has introduced their initials, there will be a screen showing how far each player has arrived to the last level.
 
-IMAGEN DEL LEVEL REACHED
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/RecordlevelOfToday.png?raw=true)
 
 ### Ending and Credits
 
