@@ -1,0 +1,6 @@
+* [Welcome Page](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki)
+* [General Analysis](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/General-Analysis)
+* [Design](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Design)
+* [UI](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI)
+* [Audio](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Audio)
+* [Art](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art)
