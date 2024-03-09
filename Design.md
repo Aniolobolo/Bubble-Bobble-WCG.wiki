@@ -157,6 +157,15 @@ Power-ups that affect the bubbles:
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/c/c1/Pink_Candy_BB.png/revision/latest?cb=20180417210734) | Candies | There are 3 types of candy that affect the bubbles. Pink candies extend the distance that the bubbles can travel, blue candies increase the speed of the bubbles, and finally yellow candies increase the firing rate of the bubbles. | Pink candies appear after shooting 35 or more bubbles. Blue candies appear after popping 35 or more bubbles. Yellow candies appear after jumping 35 or more times. |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/f/fa/Cross_of_Fire_BB.png/revision/latest?cb=20180417210445) | Cross of Fire | Gives the player the ability to shoot fireballs that eliminate enemies on contact. The effect ends after 16 fireballs have been shot. | Appears after eliminating 5 enemies with Water Bubbles. |
 
+Power-ups that affect the stage, making it a bonus stage:
+| Sprite| Name| Description| Condition|
+| --- | --- | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ea/Orange_Potion_BB.png/revision/latest?cb=20180422171902) | Orange Holy Water | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/4/43/Red_Potion_BB.png/revision/latest?cb=20180422172050) | Red Holy Water | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/bb/Green_Potion_BB.png/revision/latest?cb=20180422171548) | Green Holy Water | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a4/Yellow_Potion_BB.png/revision/latest?cb=20180422172056) | Yellow Holy Water | --- | --- |
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ea/Orange_Potion_BB.png/revision/latest?cb=20180422171902) | Purple Holy Water | --- | --- |
+
 ## Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
 
