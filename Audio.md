@@ -9,7 +9,7 @@
 |![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Game%20Over.png) | Game over | [Game Over](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/09%20Game%20Over.ogg) |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ExtendRoom.png) | Extend room | [Extend room](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/03%20Extend%20~%20Bonus%20Music.ogg) |
 | --- | Secret room | [Secret Room](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/04%20Secret%20Room.ogg)|
-| ![]https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/bublbobl.zip%20(5).png| Level 100| [Level 100 Boss fight](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/06%20Super%20Drunk.ogg)|
+| ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/bublbobl.zip%20(5).png)| Level 100| [Level 100 Boss fight](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/06%20Super%20Drunk.ogg)|
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Ending.png) | False ending | [False ending](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/05%20False%20Ending.ogg) |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/trueEnding.png) | True ending | [True ending](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/07%20Real%20Ending.ogg) |
 
