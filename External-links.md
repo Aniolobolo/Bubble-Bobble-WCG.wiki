@@ -10,8 +10,7 @@ Solo si lo veo
 
 ### Player spritesheets
 
-![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player1.png?raw=true) https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player2.png?raw=true
-
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player1.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player2.png?raw=true)
 ### Enemies spritesheets
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Enemies.png?raw=true)
