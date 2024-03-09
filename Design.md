@@ -166,7 +166,11 @@ Power-ups that affect the stage, making it a bonus stage:
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/a/a4/Yellow_Potion_BB.png/revision/latest?cb=20180422172056) | Yellow Holy Water | Turns the level into a bonus level by filling the stage with rainbows. | Appears after falling off the bottom of the screen and coming out the top 18 times. |
 | ![](https://static.wikia.nocookie.net/bubblebobble/images/2/29/Purple_Potion_BB.png/revision/latest?cb=20180422171906) | Purple Holy Water | Turns the level into a bonus level by filling the stage with music notes. | Appears after falling off the bottom of the screen and coming out the top 19 times. |
 
+### Bonus levels
 
+Bonus levels flood the stage with special items that the player has to collect in a certain amount of time to get an additional score multiplier. According to the amount of items the player has collected in the time the bonus level is active, that number will be multiplied by 500, giving the player a large amount of score to increase the highscore.
+
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/BonusLevel.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/BonuslevelEND.png?raw=true)
 
 ## Progression
 Normally, arcade games do not have any type of checkpoints in the levels, meaning that you have to start the game all over again if you are defeated. Being that Bubble Bobble is an arcade game, this also is true, making it really challenging to progress through all the 100 levels that it offers without being defeated.
