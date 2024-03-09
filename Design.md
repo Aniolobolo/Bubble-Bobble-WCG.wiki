@@ -13,7 +13,7 @@
 * [Controls](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Design#controls)
 
 # Narrative Structure
-The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that live peacefully with their girlfriends, Betty and Patty. One day, Betty and Patty get lost in the Magician's Forest, stumbling into the Cave of Monsters, where they find an evil wizard called Super Drunk, that kidnaps them. In an attempt to rescue their girlfriends, Bubby and Bobby try to enter the Cave of Monsters, but they are transformed into two Bubble Dragons by Super Drunk. Now transformed as bubble shooting dragons, they are known as Bub and Bob, and their mission is to progress through 100 floors of the Cave of Monsters, meeting their new abilities, and defeating the enemies they will meet to finally rescue their girlfriends.
+The story of Bubble Bobble follows the two protagonists, Bubby and Bobby, that live with their girlfriends, Betty and Patty. One day, Betty and Patty get lost in the Magician's Forest, stumbling into the Cave of Monsters, where they find an evil wizard called Super Drunk, that kidnaps them. In an attempt to rescue their girlfriends, Bubby and Bobby try to enter the Cave of Monsters, but they are transformed into two Bubble Dragons by Super Drunk. Now transformed as bubble shooting dragons, they are known as Bub and Bob, and their mission is to progress through 100 floors of the Cave of Monsters, meeting their new abilities, and defeating the enemies they will meet to finally rescue their girlfriends.
 
 # Level Analysis
 The original game has 100 levels, but in our interpretation we will only include 4 levels and the final boss. An analysis of the levels we will use can be found below.
@@ -54,7 +54,7 @@ In this level, we can find these enemies:
 And these special bubbles:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles release a torrent of water that travels down across the platforms of the stage, sweeping away any enemies in its path and instantly defeating them. The player can also travel on the torrents of water created by Water Bubbles, but will not take any damage.|
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/e/ec/Water_Bubble_BB.png/revision/latest?cb=20130107232355)| Water Bubble| Water Bubbles burst forth, unleashing a powerful stream that rushes along the stage's platforms, washing away enemies and instantly eliminating them. Players can ride these water currents safely, avoiding harm as they move across the stage.|
 
 ## Level 3:
 
@@ -96,7 +96,7 @@ Difficulty: Hard
 In this level, we can find this boss:
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b5/Grumple_grommit_arcade.png/revision/latest?cb=20121224021624) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall and stopping intermittently to hurl out waves of whiskey bottles that damage the player if they make contact.| 
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b5/Grumple_grommit_arcade.png/revision/latest?cb=20121224021624) | Super Drunk| Super Drunk will move around the room in a diagonal pattern, changing direction upon hitting a wall. Super Drunk also goes intermittently hurling out waves of whiskey bottles that damage the player if they make contact.| 
 
 And these special bubbles:
 | Sprite| Name| Description|
@@ -128,7 +128,7 @@ If the player takes too long to finish a level, the message "Hurry up!" will app
 
 | Sprite| Name| Description|
 | --- | --- | --- |
-| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b1/Baron_von_blubba_arcade.png/revision/latest?cb=20121224020734) | Skel-Monsta| These enemies usually appear after the player takes too long to complete a level after the message "Hurry up!" alert text appears. They are invincible, and they won't stop going after the player until they lose a life or defeat all the enemies.| 
+| ![](https://static.wikia.nocookie.net/bubblebobble/images/b/b1/Baron_von_blubba_arcade.png/revision/latest?cb=20121224020734) | Skel-Monsta| These enemies appear after the player takes too long to complete a level after the message "Hurry up!" alert text appears. They are invincible, and they won't stop going after the player until they lose a life or defeat all the enemies.| 
 
 ### Bubbles and special bubbles
 Throughout the game, the player is able to shoot bubbles to attack the enemies, but sometimes, special bubbles have unique abilities that make the level easier, damaging the enemies faster, or completely flooding the platforms sweeping them away. In the game, there are 4 special bubbles:
