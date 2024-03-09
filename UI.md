@@ -63,6 +63,6 @@ After the player reaches and completes the 100th level, an ending animation will
 
 # UI Spritesheet
 
-![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/UISpritesheet.png?raw=true)
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ui.png?raw=true)
 
 Here we can see part of the main sprite sheet from the game, adapted to the things that appear on the UI. The main aspects of this sprite sheet are the main title, the Taito logotype, the scoring system numbers, the text typography used for the game, etc.
