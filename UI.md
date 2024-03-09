@@ -42,11 +42,11 @@ IMAGEN DEL LEVEL REACHED
 
 After the player reaches and completes the 100th level, an ending animation will play depending on how the player has beaten the last level. If the last level is completed with two players, the true ending animation will play. After that, the end credits will roll.
 
-IMAGEN DEL ENDING Y DEL CREDITS
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Ending.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/trueEnding.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Credits.png?raw=true)
 
 # Heads Up Display Analysis
 
-IMAGEN
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/bublbobl.zip%20(3).png?raw=true)
 
 * Green: Player 1's actual score. If Player 1 is not playing, there will be a text suggesting the player to insert a coin, so another player can join.
 * Red: General high score.
@@ -58,5 +58,4 @@ IMAGEN
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/UISpritesheet.png?raw=true)
 
-Here we can see part of the main sprite sheet from the game, adapted to the things that appear on the UI. The main aspects of this sprite sheet are the main title, the Taito logotype, the scoring system numbers, and the text typography used for the game.
-
+Here we can see part of the main sprite sheet from the game, adapted to the things that appear on the UI. The main aspects of this sprite sheet are the main title, the Taito logotype, the scoring system numbers, the text typography used for the game, etc.
