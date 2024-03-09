@@ -6,11 +6,11 @@
 * [Sprite Analysis](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#sprite-analysis)
  
 * [Level Art](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-art)
- * [Level 1](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-1)
- * [Level 2](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-2)
- * [Level 3](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-3)
- * [Level 4](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-4)
- * [Level 5](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-5)
+   * [Level 1](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-1)
+   * [Level 2](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-2)
+   * [Level 3](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-3)
+   * [Level 4](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-4)
+   * [Level 5](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Art#level-5)
 
 
 # Mood analysis & Concept Art
