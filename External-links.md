@@ -6,23 +6,24 @@ Enserio
 No lo defraudaré, papá, voy a hacer chocolate casero. ¿Me cree?
 Solo si lo veo
 
-## Sprite Analysis
+# Sprite Analysis
 
-### Player spritesheets
+## Player spritesheets
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player1.png?raw=true) ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Player2.png?raw=true)
-### Enemies spritesheets
+
+## Enemies spritesheets
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Enemies.png?raw=true)
 
-### Items spritesheet
+## Items spritesheet
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/fOOD.png?raw=true)
 
-### Misc. 
+## Misc. 
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Miscelaneous.png?raw=true)
 
-### UI
+## UI
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/ui.png?raw=true)
