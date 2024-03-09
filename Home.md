@@ -24,4 +24,3 @@ Aniol López Ortega
 3. [UI](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/UI)
 4. [Audio](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Audio)
 5. [Art](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/Art)
-6. [External Links](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/External-links)
