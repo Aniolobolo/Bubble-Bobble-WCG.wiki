@@ -8,7 +8,7 @@ Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors 
 
 <img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster3.png" width="300" height="300">
 
-<img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png" width="300" height="300">
+<img src="https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png" width="500" height="300">
 
 --Spritesheets y algo de explicacion sobre ellos--
 # Level Art
