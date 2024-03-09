@@ -1,10 +1,10 @@
 # indice
 # Mood analysis & Concept Art
 Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors typical of the arcades, but the enemies and the enviorments have a unique style that gives the game his own charm.
-![Flyer for the North American arcade release of Bubble Bobble](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster1.png=250x250)
-![Bubble Bobble Nes Edition cover](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster2.png=250x250)
-![Bubble Bobble Master System edition cover](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster3.png=250x250)
-![Sticker from the top part of the arcade machines of Bubble Bobble](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png=250x250)
+![Flyer for the North American arcade release of Bubble Bobble](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster1.png =250x250)
+![Bubble Bobble Nes Edition cover](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster2.png =250x250)
+![Bubble Bobble Master System edition cover](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster3.png =250x250)
+![Sticker from the top part of the arcade machines of Bubble Bobble](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Poster4.png =250x250)
 --Spritesheets y algo de explicacion sobre ellos--
 # Level Art
 ## level 1
