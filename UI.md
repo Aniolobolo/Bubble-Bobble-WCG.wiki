@@ -1,6 +1,12 @@
 ### Page Content
 * [Game Workflow](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#game-workflow)
     * [Start and Main Menu](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#start-and-main-menu)
+    * [Before the Player can Play](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#before-the-player-can-play)
+    * [In-game](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#in-game)
+    * [Game Over](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#in-game)
+    * [Ending and Credits](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#ending-and-credits)
+* [Heads Up Display Analysis](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#heads-up-display-analysis)
+* [UI Spritesheet](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#ui-spritesheet)
 
 # Game Workflow
 ### Start and Main Menu
