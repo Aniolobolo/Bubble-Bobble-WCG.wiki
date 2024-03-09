@@ -39,7 +39,9 @@ The Third level is composed of 15 platforms with different sizes and five enemie
 <img src="https://camo.githubusercontent.com/8c881fed094bdf074c4485953fdb6be49706a1bcf9f7933bc60291edfdd0d412/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6438335f6c617267652e676966" width="256" height="224">
 <br></br>
 The forth level is composed of some horizontal platforms and a giant rectangle in the middle, these level has 7 enemies which 6 of them are a new type of enemy called Drunk, these is the first time we see them and is a little teaser of the final boss.These level also has the mechanic of drop to the bottom and appearing back to the top.
+
 ## Level 5
-These is the final level, is composed by 9 short horizontal platforms, in these level there is only one enemy,The Super Drunk, will move around the room in a diagonal pattern, changing direction upon hitting a wall. Super Drunk also goes intermittently hurling out waves of whiskey bottles that damage the player if they make contact. Also we have thunder bobbles in each side to boost up and defeat the boss, we also have each protagonist girlfriends trapped in bubbles on the screen.
 <img src="https://camo.githubusercontent.com/896847d82c960573bb874824795ef2421d3112032c81c929c723c6802738ad84/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6430305f6c617267652e676966" width="256" height="224">
 <br></br>
+These is the final level, is composed by 9 short horizontal platforms, in these level there is only one enemy,The Super Drunk, will move around the room in a diagonal pattern, changing direction upon hitting a wall. Super Drunk also goes intermittently hurling out waves of whiskey bottles that damage the player if they make contact. Also we have thunder bobbles in each side to boost up and defeat the boss, we also have each protagonist girlfriends trapped in bubbles on the screen.
+
