@@ -36,4 +36,6 @@ Solo si lo veo
 
 ## Tileset
 
+There is a tile next to a every number. The number corresponds to the number of the level of the game.
+
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Tileset.png?raw=true)
