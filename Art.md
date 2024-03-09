@@ -21,6 +21,7 @@ These level beign the first is an easy one with few enemies,and if u pop all the
 
 <img src="https://camo.githubusercontent.com/0a7c68f10040bcbebc1cfb99ce7b251f2b67ca540f424d505325abaae8e526d9/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6436345f6c617267652e676966" width="256" height="224">
 The second level has a cool composition, as we see in the image the tiles are placed in a tap form, 
+
 ## Level 3
 
 <img src="https://camo.githubusercontent.com/31545c2e1ea4c33ef4a22182f8197c347d84a181a0a50d5b535469b82cd20c0e/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6430395f6c617267652e676966" width="256" height="224">
