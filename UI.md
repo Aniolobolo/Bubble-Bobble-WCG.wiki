@@ -1,6 +1,6 @@
 ### Page Content
 * [Game Workflow](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#game-workflow)
- * [Start and Main Menu](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#start-and-main-menu)
+** [Start and Main Menu](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/UI#start-and-main-menu)
 
 # Game Workflow
 ### Start and Main Menu
