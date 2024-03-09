@@ -34,6 +34,7 @@ The second level has a cool composition, as we see in the image the tiles are pl
 <img src="https://camo.githubusercontent.com/31545c2e1ea4c33ef4a22182f8197c347d84a181a0a50d5b535469b82cd20c0e/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6430395f6c617267652e676966" width="256" height="224">
 <br></br>
 The Third level is composed of 15 platforms with different sizes and five enemies,these enemies are the Mighta and these is their introduction to the game,These enemies walk back and forth pushing boulders when they approach the player. 
+
 ## Level 4
 
 <img src="https://camo.githubusercontent.com/8c881fed094bdf074c4485953fdb6be49706a1bcf9f7933bc60291edfdd0d412/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6438335f6c617267652e676966" width="256" height="224">
@@ -43,5 +44,5 @@ The forth level is composed of some horizontal platforms and a giant rectangle i
 ## Level 5
 <img src="https://camo.githubusercontent.com/896847d82c960573bb874824795ef2421d3112032c81c929c723c6802738ad84/68747470733a2f2f6164616d64617765732e636f6d2f726574726f67616d696e672f626267756964652f696d616765732f726f756e6430305f6c617267652e676966" width="256" height="224">
 <br></br>
-These is the final level, is composed by 9 short horizontal platforms, in these level there is only one enemy,The Super Drunk, will move around the room in a diagonal pattern, changing direction upon hitting a wall. Super Drunk also goes intermittently hurling out waves of whiskey bottles that damage the player if they make contact. Also we have thunder bobbles in each side to boost up and defeat the boss, we also have each protagonist girlfriends trapped in bubbles on the screen.
+This is the final level, is composed by 9 short horizontal platforms, in these level there is only one enemy,The Super Drunk, will move around the room in a diagonal pattern, changing direction upon hitting a wall. Super Drunk also goes intermittently hurling out waves of whiskey bottles that damage the player if they make contact. Also we have thunder bobbles in each side to boost up and defeat the boss, we also have each protagonist girlfriends trapped in bubbles on the screen.
 
