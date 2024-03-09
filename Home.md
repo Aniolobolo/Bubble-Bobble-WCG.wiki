@@ -1,7 +1,7 @@
 # Wizard Cooking Games | Project 1: Bubble Bobble
 
 ## Team photo
-![](https://media.discordapp.net/attachments/1172588365695156386/1213805328093814815/OIG3.png?ex=65f6cf4d&is=65e45a4d&hm=868037013ab681b795c74569063c5e66a2276582d51043807b26af250e85ee65&=&format=webp&quality=lossless&width=905&height=905)
+![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Team%20skull.jpeg)
 
 ## Bubble Bobble
 ![](https://adamdawes.com/retrogaming/bbguide/images/round04_large.gif) ![](https://adamdawes.com/retrogaming/bbguide/images/round10_large.gif)
