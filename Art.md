@@ -14,7 +14,7 @@
 
 
 # Mood analysis & Concept Art
-Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors typical of the arcades, but the enemies and the enviorments have a unique style that gives the game his own charm.
+Bubble Bobble is an arcade game with a cartoonish-like style with bright colors typical of the arcades, but the enemies and the environments have a unique style that gives the game his own charm.
 
 # Covers
 ## Flyer for the North American arcade release of Bubble Bobble
