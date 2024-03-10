@@ -1,5 +1,6 @@
 # Page content
---Poner indice aqui
+* [Game Music](https://github.com/Aniolobolo/Bubble-Bobble-WCG/wiki/Audio#game-music)
+* 
 # Game Music
 | Image| Level| Audio|
 | --- | --- | --- |
@@ -13,3 +14,4 @@
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Ending.png) | False ending | [False ending](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/05%20False%20Ending.ogg) |
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/trueEnding.png) | True ending | [True ending](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/07%20Real%20Ending.ogg) |
 
+# Game Sound Effects
