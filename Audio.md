@@ -15,4 +15,4 @@
 | ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/trueEnding.png) | True ending | [True ending](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/07%20Real%20Ending.ogg) |
 
 # Game Sound Effects
-[SFX](https://www.youtube.com/watch?app=desktop&v=VsBFfcwAe1I)
+[SFX](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/Wiki_Music/Bubble%20Bobble%20(SFX).ogg)
