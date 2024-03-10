@@ -25,20 +25,20 @@ The origin of the action-platformer genre in video games can be traced back to t
 
 
 # Technical Profile
-Central Processing Unit (CPU): The game likely ran on custom arcade hardware, possibly utilizing a Z80 or similar microprocessor.
 
-![](https://segaretro.org/images/f/f9/Z80.jpg)
+* Main CPU: (2x) Z80 (@ 6 MHz)
+* Sound CPU: Z80 (@ 3 MHz)
+* Sound Chips: YM2203 (@ 3 MHz), YM3526 (@ 3 MHz)
+* Orientation: Horizontal
+* Video Resolution: 256 x 224 pixels
+* Aspect Ratio: 4/3
+* Screen Refresh Rate: 59.00 Hz
+* Color Palette: 256
+* Players: 2
+* Control: 8-way joystick
+* Buttons: 2
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bubble_Bobble_arcade_machine.jpg/220px-Bubble_Bobble_arcade_machine.jpg" width="300" height="400">
 
-* A display output, on which the game is displayed. They may display either raster or vector graphics, raster being most common. Standard resolution is between 262.5 and 315 vertical lines,depending on the refresh rate (usually between 50 and 60 Hz). Slower refresh rates allow for better vertical resolution. Monitors may be oriented horizontally or vertically, depending on the game. Some games use more than one monitor. Some newer cabinets have monitors that can display high-definition video.
-* An audio output for sound effects and music, usually produced from a sound chip.
-Printed circuit boards (PCB) or arcade system boards, the actual hardware upon which the game runs. Hidden within the cabinet. Some systems, such as the SNK Neo-Geo MVS, use a mainboard with game carts. Some mainboards may hold multiple game carts as well.
-* A power supply to provide DC power to the arcade system boards and low voltage lighting for the coin slots and lighted buttons.
-* A marquee, a sign above the monitor displaying the game's title. They are often brightly colored and backlit.
-* A bezel, which is the border around the monitor. It may contain instructions or artwork.
-* A control panel, a level surface near the monitor, upon which the game's controls are arranged. Control panels sometimes have playing instructions. Players often pile their coins or tokens on the control panels of upright and cocktail cabinets.
-* Coin slots, coin returns and the coin box, which allow for the exchange of money or tokens. They are usually below the control panel. Very often, translucent red plastic buttons are placed in between the coin return and the coin slot. When they are pressed, a coin or token that has become jammed in the coin mechanism is returned to the player. See coin acceptor. In some arcades, the coin slot is replaced with a card reader that reads data from a game card bought from the arcade operator.
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bubble_Bobble_arcade_machine.jpg/220px-Bubble_Bobble_arcade_machine.jpg)
 
 # History of the game
 Bubble Bobble is a platform game series originally developed and published by Taito. The first entry in the series, Bubble Bobble, was released in 1986 as an arcade cabinet.
