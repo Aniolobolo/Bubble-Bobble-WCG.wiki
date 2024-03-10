@@ -42,13 +42,12 @@ The origin of the action-platformer genre in video games can be traced back to t
 
 # History of the game
 Bubble Bobble is a platform game series originally developed and published by Taito. The first entry in the series, Bubble Bobble, was released in 1986 as an arcade cabinet.
+
+
+Taito Corporation is a Japanese company that specializes in video games, toys, arcade cabinets, and game centers, based in Shinjuku, Tokyo. The company was founded by Michael Kogan in 1953 as the Taito Trading Company, importing vodka, vending machines, and jukeboxes into Japan. It began production of video games in 1973. In 2005, Taito was purchased by Square Enix, becoming a wholly owned subsidiary by 2006. Is recognized as an important industry influencer in the early days of video games, producing a number of hit arcade games such as Speed Race (1974), Western Gun (1975), Space Invaders (1978), Bubble Bobble (1986), and Arkanoid (1986).
+
 <img src="https://www.teleadhesivo.com/es/img/arc067-jpg/folder/products-listado-merchanthover/pegatinas-coches-motos-taito-corporation-logo.jpg" width="400" height="400">
-
-
-Taito Corporation is a Japanese company that specializes in video games, toys, arcade cabinets, and game centers, based in Shinjuku, Tokyo. The company was founded by Michael Kogan in 1953 as the Taito Trading Company, importing vodka, vending machines, and jukeboxes into Japan. It began production of video games in 1973. In 2005, Taito was purchased by Square Enix, becoming a wholly owned subsidiary by 2006.
-
-
-Taito is recognized as an important industry influencer in the early days of video games, producing a number of hit arcade games such as Speed Race (1974), Western Gun (1975), Space Invaders (1978), Bubble Bobble (1986), and Arkanoid (1986). 
+ 
 
 Bubble Bobble was ported to many home video game consoles, including the Amstrad CPC, Atari ST, ZX Spectrum, Commodore 64, DOS, Apple II, Amiga, Famicom Disk System, Nintendo Entertainment System, MSX2, and Master System. The Master System port featured 200 levels and was released as Final Bubble Bobble in Japan. Ports to the Game Boy (in 1991) and the Game Boy Color (in 1996) were released as Classic Bubble Bobble.
 
