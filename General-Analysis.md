@@ -1,11 +1,11 @@
 # Page Content
-1.[Genre](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#genre)
+* [Genre](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#genre)
 
-2.[Similar games](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#similar-games)
+* [Similar games](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#similar-games)
 
-3.[Technical Profile](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#technical-profile)
+* [Technical Profile](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#technical-profile)
 
-4.[History of the game](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#history-of-the-game)
+* [History of the game](https://github.com/Aniolobolo/cooking-mages-from-outer-dimension/wiki/General-Analysis#history-of-the-game)
 
 # Genre
 Bubble bobble is a an action-platformer videogame. Action-platformer is a genre of video game that combines elements of both action and platforming gameplay. In these games, players typically control a character who must navigate through various levels filled with obstacles, enemies, and environmental hazards, often using jumping and precise movement mechanics to progress.
