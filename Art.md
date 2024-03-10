@@ -53,7 +53,7 @@ Bubble Bobble is an arcade game,with a cartoonish-like style with bright colors 
 
 ## Tileset
 
-There is tile next to a every number. The number corresponds to the number of the level of the game.
+There are tiles next to every number. That number corresponds to the number of the level of the game, as every level has different tiles.
 
 ![](https://github.com/Aniolobolo/Bubble-Bobble-WCG/blob/main/wiki_images/Tileset.png?raw=true)
 
