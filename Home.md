@@ -11,7 +11,7 @@ Bubble Bobble is an arcade videogame made in 1986 by Taito. This game is an acti
 
 ## Team Members
 Asier Ulloa García-Obledo
-- Code / Art & Design
+- Code / Design
 - [AsiGamer2](https://github.com/AsiGamer2)
 
 Aniol López Ortega
