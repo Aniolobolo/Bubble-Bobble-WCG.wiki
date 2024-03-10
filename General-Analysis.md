@@ -15,12 +15,12 @@ The origin of the action-platformer genre in video games can be traced back to t
 
 # Similar games
 * Snow Bros. (1990): Developed by Toaplan, this arcade game features gameplay mechanics similar to Bubble Bobble, where players control characters who must defeat enemies by trapping them in snowballs and then kicking them off the screen.
-![](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/snowbros1.png)
+![](https://www.insertcoinclasicos.com/wp-content/uploads/2014/09/snowbros1.png width="200" height="200")
 * Rod Land (1990): Developed by Jaleco, this arcade game features similar bubble-trapping gameplay mechanics. Players control characters armed with magic rods to trap enemies and clear stages.
 
-![](https://upload.wikimedia.org/wikipedia/en/thumb/9/98/ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png/220px-ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png)
+![](https://upload.wikimedia.org/wikipedia/en/thumb/9/98/ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png/220px-ARC_Rod_Land_%28Y%C5%8Dsei_Monogatari_Rod_Land%29.png width="200" height="200")
 * New Zealand Story (1988): Also developed by Taito, this platformer features similar cute characters and colorful levels. Players control a kiwi bird armed with arrows, navigating through levels and rescuing other kiwis.
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiFj6im7SkfrE9VzEiRFmrcXf-gFnDBIygoZOHFZ9ZXPk080uGDySe2JAR3Ley_5ZxICs&usqp=CAU)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiFj6im7SkfrE9VzEiRFmrcXf-gFnDBIygoZOHFZ9ZXPk080uGDySe2JAR3Ley_5ZxICs&usqp=CAU width="200" height="200")
 
 # Technical Profile
 Central Processing Unit (CPU): The game likely ran on custom arcade hardware, possibly utilizing a Z80 or similar microprocessor.
